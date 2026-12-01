@@ -446,7 +446,7 @@ How does this contribute towards collaboration? It enables multiple contributors
 
 Here's a link to the main repository: 
 
-- [ ] Go to the **repository ( = "repo") on GitHub**: [insert a title of the link here](insert the link to the practice reposiory here)
+- [ ] Go to the **repository ("repo") on GitHub**: \[insert a title of the link here\](insert the link to the practice reposiory here)
 
 ::: {.callout-important}
 ## What is meant by "**repo**" here?
